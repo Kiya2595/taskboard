@@ -212,3 +212,36 @@ textarea {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
   cursor: grabbing;
 }
+
+.members {
+  margin: 8px 0 16px;
+}
+
+.member-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-top: 6px;
+  max-width: 480px;
+}
+
+.member-row .row {
+  margin-top: 0;
+  align-items: center;
+}
+
+.members .add-form {
+  max-width: 480px;
+}
+
+select {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: white;
+}

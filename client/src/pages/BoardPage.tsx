@@ -19,6 +19,7 @@ import {
 } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
 import { api } from "../api";
+import MembersPanel from "../components/MembersPanel";
 
 type Card = {
   id: number;
@@ -489,6 +490,7 @@ export default function BoardPage() {
     <div className="page wide">
       <Link to="/boards">← Back to boards</Link>
       <h1>{board.title}</h1>
+      <MembersPanel boardId={board.id} isOwner={board.role === "OWNER"} />
       {error && <p className="error">{error}</p>}
 
       <DndContext
